@@ -1,0 +1,37 @@
+{
+  "version": "3.102.35072.0",
+  "course_id": "5iuNDf2HCLm",
+  "title": "Limitations of Brain (1)",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Untitled Scene"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5mNgRwiuqw9",
+      "title": "Untitled Slide",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6MtCA7k1FYF",
+      "title": "Untitled Slide",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "6olVALID56r",
+      "title": "Final",
+      "scene_index": "1.3"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 1760,
+    "height": 1078
+  },
+  "stage": {
+    "width": 1500,
+    "height": 960
+  }
+}
